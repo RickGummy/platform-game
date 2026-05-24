@@ -1,0 +1,40 @@
+Class documentation
+<---- javadoc command: ---->
+C:\Users\Patrick\Downloads\Greenfoot\Greenfoot\jdk\bin\javadoc.exe
+-author
+-version
+-nodeprecated
+-protected
+-Xdoclint:none
+-noindex
+-notree
+-nohelp
+-nonavbar
+-source
+11
+-classpath
+C:\Users\Patrick\Downloads\Greenfoot\greenfoot\lib\greenfoot.jar;C:\Users\Patrick\Downloads\Greenfoot\greenfoot\lib\bluejcore.jar;C:\Users\Patrick\Downloads\Greenfoot\greenfoot\lib\bluejeditor.jar;C:\Users\Patrick\Downloads\Greenfoot\greenfoot\lib\bluejext2.jar;C:\Users\Patrick\Downloads\Greenfoot\greenfoot\lib\junit-jupiter-5.5.2.jar;C:\Users\Patrick\Downloads\Greenfoot\greenfoot\lib\junit-jupiter-api-5.5.2.jar;C:\Users\Patrick\Downloads\Greenfoot\greenfoot\lib\junit-jupiter-engine-5.5.2.jar;C:\Users\Patrick\Downloads\Greenfoot\greenfoot\lib\junit-jupiter-migrationsupport-5.5.2.jar;C:\Users\Patrick\Downloads\Greenfoot\greenfoot\lib\junit-jupiter-params-5.5.2.jar;C:\Users\Patrick\Downloads\Greenfoot\greenfoot\lib\junit-platform-commons-1.5.2.jar;C:\Users\Patrick\Downloads\Greenfoot\greenfoot\lib\junit-platform-console-1.5.2.jar;C:\Users\Patrick\Downloads\Greenfoot\greenfoot\lib\junit-platform-console-standalone-1.5.2.jar;C:\Users\Patrick\Downloads\Greenfoot\greenfoot\lib\junit-platform-engine-1.5.2.jar;C:\Users\Patrick\Downloads\Greenfoot\greenfoot\lib\junit-platform-launcher-1.5.2.jar;C:\Users\Patrick\Downloads\Greenfoot\greenfoot\lib\junit-platform-reporting-1.5.2.jar;C:\Users\Patrick\Downloads\Greenfoot\greenfoot\lib\junit-platform-runner-1.5.2.jar;C:\Users\Patrick\Downloads\Greenfoot\greenfoot\lib\junit-platform-suite-api-1.5.2.jar;C:\Users\Patrick\Downloads\Greenfoot\greenfoot\lib\junit-platform-testkit-1.5.2.jar;C:\Users\Patrick\Downloads\Greenfoot\greenfoot\lib\junit-quickcheck-core-0.9.jar;C:\Users\Patrick\Downloads\Greenfoot\greenfoot\lib\junit-vintage-engine-5.5.2.jar;C:\Users\Patrick\Downloads\Greenfoot\greenfoot\lib\hamcrest-core-1.3.jar;C:\Users\Patrick\Downloads\Greenfoot\greenfoot\lib\bluej.jar;C:\Users\Patrick\Downloads\Greenfoot\greenfoot\lib\classgraph-4.8.90.jar;C:\Users\Patrick\Downloads\Greenfoot\greenfoot\lib\diffutils-1.2.1.jar;C:\Users\Patrick\Downloads\Greenfoot\greenfoot\lib\commons-logging-api-1.1.2.jar;C:\Users\Patrick\Downloads\Greenfoot\greenfoot\lib\jl1.0.1.jar;C:\Users\Patrick\Downloads\Greenfoot\greenfoot\lib\opencsv-2.3.jar;C:\Users\Patrick\Downloads\Greenfoot\greenfoot\lib\xom-1.2.9.jar;C:\Users\Patrick\Downloads\Greenfoot\greenfoot\lib\lang-stride.jar;C:\Users\Patrick\Downloads\Greenfoot\greenfoot\lib\nsmenufx-2.1.8.jar;C:\Users\Patrick\Downloads\Greenfoot\greenfoot\lib\richtextfx-fat-0.9.0.jar;C:\Users\Patrick\Downloads\Greenfoot\greenfoot\lib\guava-17.0.jar;C:\Users\Patrick\Downloads\Greenfoot\greenfoot\lib\httpclient-4.1.1.jar;C:\Users\Patrick\Downloads\Greenfoot\greenfoot\lib\httpcore-4.1.jar;C:\Users\Patrick\Downloads\Greenfoot\greenfoot\lib\httpmime-4.1.1.jar;C:\Users\Patrick\Downloads\Greenfoot\greenfoot\lib\javafx\lib\javafx.base.jar;C:\Users\Patrick\Downloads\Greenfoot\greenfoot\lib\javafx\lib\javafx.controls.jar;C:\Users\Patrick\Downloads\Greenfoot\greenfoot\lib\javafx\lib\javafx.fxml.jar;C:\Users\Patrick\Downloads\Greenfoot\greenfoot\lib\javafx\lib\javafx.graphics.jar;C:\Users\Patrick\Downloads\Greenfoot\greenfoot\lib\javafx\lib\javafx.media.jar;C:\Users\Patrick\Downloads\Greenfoot\greenfoot\lib\javafx\lib\javafx.properties.jar;C:\Users\Patrick\Downloads\Greenfoot\greenfoot\lib\javafx\lib\javafx.swing.jar;C:\Users\Patrick\Downloads\Greenfoot\greenfoot\lib\javafx\lib\javafx.web.jar;C:\Users\Patrick\Downloads\Greenfoot\greenfoot\scenarios\java\SideScollerFBLA
+-d
+C:\Users\Patrick\Downloads\Greenfoot\greenfoot\scenarios\java\SideScollerFBLA\doc
+-encoding
+UTF-8
+-charset
+UTF-8
+C:\Users\Patrick\Downloads\Greenfoot\greenfoot\scenarios\java\SideScollerFBLA\AnimatedActor.java
+<---- end of javadoc command ---->
+Loading source file C:\Users\Patrick\Downloads\Greenfoot\greenfoot\scenarios\java\SideScollerFBLA\AnimatedActor.java...
+Constructing Javadoc information...
+warning: unknown enum constant Tag.Any
+  reason: class file for threadchecker.Tag not found
+warning: unknown enum constant Tag.Any
+Standard Doclet version 11.0.10
+Building tree for all the packages and classes...
+Generating C:\Users\Patrick\Downloads\Greenfoot\greenfoot\scenarios\java\SideScollerFBLA\doc\AnimatedActor.html...
+Generating C:\Users\Patrick\Downloads\Greenfoot\greenfoot\scenarios\java\SideScollerFBLA\doc\package-summary.html...
+Generating C:\Users\Patrick\Downloads\Greenfoot\greenfoot\scenarios\java\SideScollerFBLA\doc\constant-values.html...
+Building index for all the packages and classes...
+Building index for all classes...
+Generating C:\Users\Patrick\Downloads\Greenfoot\greenfoot\scenarios\java\SideScollerFBLA\doc\allclasses.html...
+Generating C:\Users\Patrick\Downloads\Greenfoot\greenfoot\scenarios\java\SideScollerFBLA\doc\allclasses.html...
+Generating C:\Users\Patrick\Downloads\Greenfoot\greenfoot\scenarios\java\SideScollerFBLA\doc\index.html...
+2 warnings
